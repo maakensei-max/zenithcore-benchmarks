@@ -1,0 +1,156 @@
+{
+  "schema_version": 2,
+  "date": "2026-12-07",
+  "window_seconds": 300,
+  "run_mode": "simultaneous",
+  "model": "GPT-6.2 Sol",
+  "reasoning_effort": "low",
+  "scope": "Six Turkish/English variants repeated on one synthetic log. Both arms ran on the same client and shared provider capacity and cache.",
+  "pairing": "Matched includes only corresponding attempts answered correctly by both arms. Window totals sum matched and other completed groups. Model tokens are input plus output. Savings are one minus the matched ZenithCore total divided by the matched Native total.",
+  "units": {
+    "duration_ms": "aggregate active time in milliseconds",
+    "model_requests": "observed model requests on completed tasks",
+    "read_quota": "read quota units, separate from model tokens"
+  },
+  "window_read_quota": {
+    "zenith": 162
+  },
+  "groups": [
+    {
+      "arm": "native",
+      "group": "matched",
+      "started": 28,
+      "correct": 28,
+      "timeouts": 0,
+      "without_model": 0,
+      "duration_ms": 297791,
+      "model_requests": 135,
+      "input_tokens": 1838503,
+      "cached_input_tokens": 1697408,
+      "output_tokens": 6444
+    },
+    {
+      "arm": "native",
+      "group": "other_completed",
+      "started": 0,
+      "correct": 0,
+      "timeouts": 0,
+      "without_model": 0,
+      "duration_ms": 0,
+      "model_requests": 0,
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0
+    },
+    {
+      "arm": "native",
+      "group": "unfinished",
+      "started": 1,
+      "correct": 0,
+      "timeouts": 1,
+      "without_model": null,
+      "duration_ms": null,
+      "model_requests": null,
+      "input_tokens": null,
+      "cached_input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "arm": "zenith",
+      "group": "matched",
+      "started": 28,
+      "correct": 28,
+      "timeouts": 0,
+      "without_model": 19,
+      "duration_ms": 49458,
+      "model_requests": 18,
+      "input_tokens": 153017,
+      "cached_input_tokens": 126336,
+      "output_tokens": 681
+    },
+    {
+      "arm": "zenith",
+      "group": "other_completed",
+      "started": 133,
+      "correct": 133,
+      "timeouts": 0,
+      "without_model": 89,
+      "duration_ms": 245860,
+      "model_requests": 88,
+      "input_tokens": 748088,
+      "cached_input_tokens": 626688,
+      "output_tokens": 3337
+    },
+    {
+      "arm": "zenith",
+      "group": "unfinished",
+      "started": 1,
+      "correct": 0,
+      "timeouts": 1,
+      "without_model": null,
+      "duration_ms": null,
+      "model_requests": null,
+      "input_tokens": null,
+      "cached_input_tokens": null,
+      "output_tokens": null
+    }
+  ],
+  "summary": {
+    "date": "2026-12-07",
+    "zenithWindow": {
+      "correct": 161,
+      "noModel": 108,
+      "withModel": 53,
+      "tokens": 905123,
+      "readQuota": 162
+    },
+    "matched": [
+      [
+        28,
+        28
+      ],
+      [
+        135,
+        18
+      ],
+      [
+        1838503,
+        153017
+      ],
+      [
+        1697408,
+        126336
+      ],
+      [
+        6444,
+        681
+      ],
+      [
+        1844947,
+        153698
+      ],
+      [
+        297.791,
+        49.458
+      ]
+    ],
+    "windows": [
+      [
+        29,
+        162
+      ],
+      [
+        28,
+        161
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1844947,
+        905123
+      ]
+    ]
+  }
+}
